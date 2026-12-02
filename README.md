@@ -35,5 +35,31 @@
 <br>Một ảnh ví dụ về biên lai giao dịch( rút tiền)
 <br><img width="570" height="683" alt="GD_BienLai" src="https://github.com/user-attachments/assets/836c6786-3fde-42c0-b413-e6c8702054b2" />
 
+## Màn hình chuyển tiền
+
+<br>  Tại trang chủ chọn chức năng chuyển tiền, giao diện chuyển tiền xuất hiện cùng form có sẵn. Điền thông tin TK nhận tiền (TK để thử: STK:100010002), sau đó nhấn "Kiểm tra" để hiển thị tên chủ STK. Nhập số tiền cần chuyển và xác nhận. Sau khi chuyển cũng có thông báo nhận biên lai như chức năng rút tiền( gọi chung là chức năng giao dịch).
+<img width="1245" height="860" alt="GD_Chuyentien" src="https://github.com/user-attachments/assets/d6898c51-6170-4e87-a54f-bedd85010c53" />
+
+## Màn hình lịch sử giao dịch
+
+<br>- Tại trang chủ chọn chức năng lịch sử giao dịch, chi tiết lịch sử giao dịch sẽ hiện như sau:
+<img width="1246" height="861" alt="GD_Lichsugiaodich" src="https://github.com/user-attachments/assets/5ad350ee-d606-4eb5-a648-9451a3f6c2e0" />
+<br>- Mọi giao dịch sẽ được lưu lại ở trang giao diện này( Thử tạo giao dịch để kiểm tra)
+
+## Màn hình thông tin khách hàng
+
+<br>  Tại trang chủ nhấn chọn chức năng thông tin khách hàng, form có sẵn sẽ hiện lên. Tại đây có thể xem hoặc chỉnh sửa thông tin nếu cần rồi lưu lại thông tin
+<img width="1245" height="858" alt="GD_ThongtinTK" src="https://github.com/user-attachments/assets/3a40482e-80f6-4d1a-99ff-701ab61acb9c" />
+
+## Màn hình thông tin tài khoản thẻ
+
+<br> Tại trang chủ nhấn chọn chức năng thông tin tài khoản thẻ, màn hình giao diện sẽ xuất hiện kèm form sẵn có. Tại đây có thông tin thẻ và có thể thay đổi mã PIN ngay tại trang giao diện này ở mục bảo mật quản lý thẻ.
+<img width="1245" height="858" alt="GD_Thongtinthe" src="https://github.com/user-attachments/assets/12dd4bdf-88c8-411c-8321-3e95757d4357" />
+
+# Phần 3: Tổng kết
+
+<br>  Trên đây là toàn bộ thông tin của nhóm sinh viên thực hiện đề tài và hướng dẫn chạy thử chương trình kèm ảnh minh hoạ. Về phần đề tài nhóm đã thống nhất chọn và phân chia công việc cụ thể( chi tiết hơn ở Báo Cáo Chuyên Đề). Bài làm của nhóm đã tổng hợp tất cả các kiến thức đã được học trên lớp, ngoài ra tự tìm hiểu thêm để bài làm được hoàn chỉnh. Cảm ơn thầy đã đọc và mong có nhận xét từ phía thầy.
+<br>
+<br>Chúng em xin kết thúc tại đây!
 
 
