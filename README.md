@@ -7,6 +7,7 @@
 ## Giới thiệu tổng quan:
 1. Phần giao diện: có tổng cộng 10 giao diện
 2. Phần cấu trúc thư mục: chia làm 4 thư mục lớn( DAL, BLL, DTO và GUI cùng các class kèm theo
+3. Phần kết luận
 # Phần 2: Hướng dẫn chạy và ảnh giao diện
 ## Màn hình đăng nhập
 <img width="940" height="657" alt="GD_Dangnhap" src="https://github.com/user-attachments/assets/1c42ab1f-255f-4cb4-a598-7c37d980b7b3" />
